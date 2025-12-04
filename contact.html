@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aapka Naam | Professional Portfolio</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="mb-4 text-warning text-center" data-aos="fade-down"> Contact Us</h2>
+            <!-- <p class="lead mb-5 text-center" data-aos="fade-up">Aap mujhse in tareekon se sampark kar sakte hain. Chaliye, aapke agle project ke baare mein baat karte hain!</p> -->
+
+            <div class="row justify-content-center">
+                
+                <div class="col-lg-7 col-md-9 mb-4" data-aos="fade-right" data-aos-delay="200" style="padding: 20px; border-radius: 8px; background-color: rgba(0, 0, 0, 0.4);">
+                    <h3 class="mb-3 text-center" style="color: #ffffff;">Message Bhejein</h3>
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label" style="color: #ffffff;">Naam</label>
+                            <input type="text" class="form-control" id="name" placeholder="Apna Poora Naam" required style="background-color: #343a40; color: #ffffff; border: 1px solid #6c757d;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label" style="color: #ffffff;">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="aapka@email.com" required style="background-color: #343a40; color: #ffffff; border: 1px solid #6c757d;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="subject" class="form-label" style="color: #ffffff;">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="Project Inquiry, Feedback, etc." style="background-color: #343a40; color: #ffffff; border: 1px solid #6c757d;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label" style="color: #ffffff;">Aapka Message</label>
+                            <textarea class="form-control" id="message" rows="5" placeholder="Yahan apna message likhein..." required style="background-color: #343a40; color: #ffffff; border: 1px solid #6c757d;"></textarea>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-warning btn-lg" style="background-color: #ffc107; color: #343a40; border: none; padding: 10px 20px; border-radius: 5px; font-weight: bold; transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;" onmouseover="this.style.backgroundColor='#e0a800'; this.style.transform='translateY(-3px)'; this.style.boxShadow='0 5px 15px rgba(255, 193, 7, 0.4)';" onmouseout="this.style.backgroundColor='#ffc107'; this.style.transform='translateY(0)'; this.style.boxShadow='none';">Message Bhejein <i class="fas fa-paper-plane ms-2"></i></button>
+                        </div>
+                    </form>
+                </div>
+
+              
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-3 border-top border-secondary">
+        <div class="container">
+            <p class="mb-0">&copy;  AbdulHassan 2025</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // AOS ko initialize (shuru) karein
+        AOS.init({
+            duration: 1200, // Animation ki speed (milliseconds)
+            once: true,    // Sirf ek baar animate karein
+            mirror: false // Elements ko wapas upar scroll karne par unhe animate na karein
+        });
+    </script>
+</body>
+</html>
