@@ -56,6 +56,33 @@
  * # custom block grid STACK breakpoints
  *
  * ------------------------------------------------------------------- */
+
+ .dots-fade {
+    display: none; /* Pehle se hidden rahega */
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 20px;
+}
+
+.dots-fade div {
+    width: 12px;
+    height: 12px;
+    background-color: #333; /* Dark gray/black dots */
+    border-radius: 50%;
+    animation: fade 1.2s infinite ease-in-out;
+}
+
+/* Dots ki timing alag alag rakhein */
+.dots-fade div:nth-child(1) { animation-delay: 0s; }
+.dots-fade div:nth-child(2) { animation-delay: 0.2s; }
+.dots-fade div:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes fade {
+    0%, 80%, 100% { opacity: 0.2; transform: scale(0.8); }
+    40% { opacity: 1; transform: scale(1); }
+}
+
 @media screen and (max-width:1000px) {
   .block-1000-full > .column {
     -ms-flex: 0 0 100%;

@@ -1,42 +1,26 @@
 <!DOCTYPE html>
 <html class="no-js" lang="en">
 <head>
-
-    <!--- basic page needs
-    ================================================== -->
     <meta charset="utf-8">
     <title>AbdulHassan</title>
     <meta name="description" content="">
     <meta name="author" content=""> 
-
-    <!-- mobile specific metas
-    ================================================== -->
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- CSS
-    ================================================== -->
     <link rel="stylesheet" href="css/base.css">
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/vendor.css">
-
-    <!-- script
-    ================================================== -->
     <script src="js/modernizr.js"></script>
 
     <!-- favicons
     ================================================== -->
-    <!-- <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-    <link rel="manifest" href="site.webmanifest"> -->
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="-192x192" href="web-app-manifest-192x192.png">
+    <link rel="icon" type="image/png" sizes="-512x512" href="web-app-manifest-512x512.png">
+    <link rel="manifest" href="site.webmanifest"> 
 
 </head>
 
 <body id="top">
-
-
-    <!-- preloader
-    ================================================== -->
     <div id="preloader">
         <div id="loader" class="dots-fade">
             <div></div>
@@ -44,10 +28,6 @@
             <div></div>
         </div>
     </div>
-
-
-    <!-- header
-    ================================================== -->
     <header class="s-header">
 
         <div class="header-logo">
@@ -64,22 +44,19 @@
                     <li><a class="smoothscroll" href="#about" title="About">About</a></li>
                     <li><a class="smoothscroll" href="#services" title="Services">Services</a></li>
                     <li><a class="smoothscroll" href="#portfolio" title="Works">Works</a></li>
-                    <li><a href="mailto:#0" title="Contact us">Say Hello</a></li>
+                    <li><a href="https://wa.me/923042730145?text=Hello%20AbdulHassan" title="Contact us">Say Hello</a></li>
                 </ul>
-            </nav> <!-- end header-nav-wrap -->
+            </nav> 
 
-            <a href="contact.html" class="btn btn--stroke btn--small"> Contact </a>
+            <a href="contact.php" class="btn btn--stroke btn--small"> Contact </a>
 
-        </div> <!-- end header-content -->
+        </div> 
 
         <a class="header-menu-toggle" href="#0"><span>Menu</span></a>
 
     </header> 
 
-
-    <!-- hero
-    ================================================== -->
-    <section id="hero" class="s-hero target-section" data-parallax="scroll" data-image-src="images/fix.jpg" data-natural-width=3000 data-natural-height=2000 data-position-y=center>
+    <section id="hero" class="s-hero target-section" data-parallax="scroll" data-image-src="images/fix1.png" data-natural-width=3000 data-natural-height=2000 data-position-y=center>
 
         <div class="row hero-content">
 
@@ -303,7 +280,7 @@
                         <div class="folio-item__cat">Frontend Design</div>
                         <h4 class="folio-item__title">Building Blocks</h4>
                     </div>
-                    <a href="https://www.behance.net/" title="Project Link" class="folio-item__project-link">Project Link</a>
+                    <a href="#" title="Project Link" class="folio-item__project-link">Project Link</a>
                     <div class="folio-item__caption">
                         <p>Vero molestiae sed aut natus excepturi. Et tempora numquam. Temporibus iusto quo.Unde dolorem corrupti neque nisi.</p>
                     </div>
@@ -512,7 +489,7 @@
                 </div>
 
                 <div class="footer-email-us">
-                    <a href="contact.html" class="btn btn--primary h-full-width">Let's Talk</a>
+                    <a href="contact.php" class="btn btn--primary h-full-width">Let's Talk</a>
                 </div>
             </div>
 
