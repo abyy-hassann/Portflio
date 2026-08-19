@@ -1,10 +1,10 @@
 <?php
 // --- CONFIGURATION ---
-$host = "localhost";
+$host = "sql123.infinityfree.com";
 $db   = "portfolio_db";
-$user = "root";
+$user = "if0_41828406";
 $pass = "";
-$my_email = "aapka-email@gmail.com"; // <-- Yahan apna asli email likhein
+$my_email = "ah8787840@gmail.com"; // <-- Yahan apna asli email likhein
 
 try {
     $pdo = new PDO("mysql:host=$host;dbname=$db", $user, $pass);
@@ -125,7 +125,7 @@ try {
 
 <div class="container">
     
-    <a href="index.php" class="back-link">
+    <a href="index.html" class="back-link">
         <i class="fas fa-arrow-left me-2"></i> BACK TO HOME
     </a>
     
